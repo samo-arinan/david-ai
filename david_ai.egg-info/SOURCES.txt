@@ -1,0 +1,12 @@
+README.md
+setup.py
+david/__init__.py
+david/cli.py
+david/llm.py
+david/storage.py
+david_ai.egg-info/PKG-INFO
+david_ai.egg-info/SOURCES.txt
+david_ai.egg-info/dependency_links.txt
+david_ai.egg-info/entry_points.txt
+david_ai.egg-info/requires.txt
+david_ai.egg-info/top_level.txt
